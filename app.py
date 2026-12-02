@@ -20,7 +20,7 @@ def home():
 
         <p>Deployed automatically using GitHub Actions.</p>
 
-        <h3>.....Cloud Computing and CI/CD lab......</h3>
+        <h3>.....Cloud Computing Cloud computing cloud computing......</h3>
 
     </body>
     </html>
