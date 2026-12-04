@@ -20,7 +20,7 @@ def home():
 
         <p>Deployed automatically using GitHub Actions.</p>
 
-        <h3>its raining today</h3>
+        <h3>Se group b so raha hay </h3>
 
     </body>
     </html>
